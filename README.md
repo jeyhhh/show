@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/05-vision-guided-assembly/"><img src="exhibits/05-vision-guided-assembly/media/card.jpg" alt="项目 05 —— 深蓝色文字海报：端到端绝对定位误差小于等于 1.5 毫米。" width="100%"></a>
+<a href="exhibits/05-vision-guided-assembly/"><img src="exhibits/05-vision-guided-assembly/media/cover.jpg" alt="项目 05 —— 白色六轴机械臂的末端安装有深度相机与真空吸盘，下方摆放彩色异形零件。" width="100%"></a>
 <br><br>
 <strong>05 · 视觉引导机械臂装配</strong><br>
 <em>基于 6D 位姿估计的视觉引导精密装配</em><br>
