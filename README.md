@@ -2,9 +2,9 @@
   <img src="assets/cover.jpg" alt="Making Contact 展览封面：一只手握着红白相间的多稳态夹爪样机，黑色背景上写着 Making Contact。" width="100%">
 </p>
 
-# Making Contact · 触达
+# Making Contact
 
-**一手机械接触的视觉实验手记：抓取、转动、抵达。**
+**机器人项目图集：夹爪、灵巧手与整机系统。**
 
 这个文件夹收录了六个机器人项目的图片、视频与说明，从夹爪机构、灵巧手，到移动操作机器人和视觉引导装配。每个项目单独成页，按“图片 → 简短说明 → 可展开的工程细节”组织，方便快速浏览，也方便按需深入。
 
@@ -40,7 +40,7 @@
 <a href="exhibits/04-robocup-home/"><img src="exhibits/04-robocup-home/media/cover.jpg" alt="展厅 04 —— 白色六轴机械臂安装在移动底盘上，位于实验室中。" width="100%"></a>
 <br><br>
 <strong>04 · RoboCup@Home 移动操作机器人</strong><br>
-<em>从看见，到触达。</em><br>
+<em>从感知，到操作。</em><br>
 <sub>队长 · 整机集成 · 全国三等奖</sub>
 </td>
 </tr>
