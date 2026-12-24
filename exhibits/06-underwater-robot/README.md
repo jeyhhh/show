@@ -7,7 +7,7 @@
 **项目类型** 课程设计 · **角色** 团队负责人
 
 <p align="center">
-  <img src="media/cover.jpg" alt="放在瓷砖地面上的水下机器人近景：可见透明圆柱形外壳、橙色卡箍、涵道推进器与前端的照明灯。" width="820">
+  <img src="media/cover-blurred.jpg" alt="放在瓷砖地面上的水下机器人近景：可见透明圆柱形外壳、橙色卡箍、涵道推进器与前端的照明灯；顶部两角的鞋子区域经模糊处理。" width="820">
 </p>
 <p align="center"><sub>水下机器人样机实物照片（摄于实验室）</sub></p>
 

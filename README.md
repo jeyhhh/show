@@ -53,7 +53,7 @@
 <sub>眼在手上视觉 · 手眼标定 · 全国二等奖</sub>
 </td>
 <td width="50%" valign="top">
-<a href="exhibits/06-underwater-robot/"><img src="exhibits/06-underwater-robot/media/cover.jpg" alt="项目 06 —— 水下机器人样机放在瓷砖地面上，可见透明舱段、推进器和照明灯。" width="100%"></a>
+<a href="exhibits/06-underwater-robot/"><img src="exhibits/06-underwater-robot/media/cover-blurred.jpg" alt="项目 06 —— 水下机器人样机放在瓷砖地面上，可见透明舱段、推进器和照明灯；顶部两角的鞋子区域经模糊处理。" width="100%"></a>
 <br><br>
 <strong>06 · 水下机器人</strong><br>
 <em>水下机器人课程设计</em><br>
