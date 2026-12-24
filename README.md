@@ -50,7 +50,7 @@
 <br><br>
 <strong>05 · 视觉引导机械臂装配</strong><br>
 <em>基于 6D 位姿估计的视觉引导精密装配</em><br>
-<sub>眼在手上视觉 · 手眼标定 · 全国二等奖</sub>
+<sub>6D 位姿估计 · 手眼标定 · 全国二等奖</sub>
 </td>
 <td width="50%" valign="top">
 <a href="exhibits/06-underwater-robot/"><img src="exhibits/06-underwater-robot/media/cover-blurred.jpg" alt="项目 06 —— 水下机器人样机放在瓷砖地面上，可见透明舱段、推进器和照明灯；顶部两角的鞋子区域经模糊处理。" width="100%"></a>
