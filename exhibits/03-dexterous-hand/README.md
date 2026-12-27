@@ -93,4 +93,4 @@
 
 ---
 
-[← 上一项：四连杆平行夹爪](../02-four-bar-parallel-gripper/) · [项目目录](../../README.md#exhibits) · [下一项：RoboCup@Home 移动操作机器人 →](../04-robocup-home/)
+[← 上一项：四连杆平行夹爪](../02-four-bar-parallel-gripper/) · [项目目录](../../README.md#exhibits) · [下一项：移动操作机器人 →](../04-robocup-home/)

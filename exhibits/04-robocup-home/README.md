@@ -2,35 +2,35 @@
 
 # RoboCup@Home 移动操作机器人
 
-### 家庭服务场景下的移动操作机器人整机集成
+**2025.12 — 2026.05** · 十人团队队长 · 中国机器人大赛暨 RoboCup 中国公开赛全国三等奖
 
-**2025.12 — 2026.05** · 队长（十人团队）· 全国三等奖
-
-<p align="center">
-  <img src="media/cover.jpg" alt="实验室里，白色六轴机械臂安装在黑色移动底盘上，越过桌面伸向一台笔记本电脑。" width="820">
-</p>
-<p align="center"><sub>整机联调阶段：移动底盘、六轴机械臂、RGB-D 相机及末端执行器</sub></p>
-
-作为十人团队队长，我负责移动底盘、六自由度机械臂、末端夹爪、RGB-D 相机与嵌入式计算平台的集成调试。安装布局综合考虑机械臂可达空间、相机视场与目标作业高度，并在运动过程中检查机械臂与机身及周边环境的干涉。
-
-**获奖** 全国三等奖 · 中国机器人大赛暨 RoboCup 中国公开赛
-
-## 桌面抓取试验
+移动底盘决定机械臂的作业位置，相机视场和机械臂工作空间共同决定可抓取区域。我负责十人团队的系统集成与调试，重点协调底盘、机械臂、相机及末端夹爪的安装布局与运动边界。
 
 <p align="center">
-  <img src="media/trial-reach.jpg" alt="实验室全景：机械臂俯向桌面，把黑色夹爪伸入一只金属锅，旁边放着塑料瓶和水杯。" width="100%">
+  <img src="media/cover.jpg" alt="AgileX X1 底盘搭载 RealMan 机械臂进行桌面操作" width="760">
 </p>
-<p align="center"><sub><strong>试验 01</strong> —— 机械臂末端夹爪探入金属锅，周围放置塑料瓶与水杯。</sub></p>
+<p align="center"><sub>整机联调 · AgileX X1 底盘、RealMan 六轴机械臂、RGB-D 相机与末端夹爪</sub></p>
+
+## 01　从场景点云到可执行抓取
+
+| 阶段 | 方法 | 输出 |
+|---|---|---|
+| 目标分离 | RGB-D 采集与 YOLOv11、SAM 分割 | 去除背景干扰的目标点云 |
+| 抓取生成 | GraspNet | 六自由度候选抓取位姿 |
+| 运动规划 | MoveIt 运动学求解与碰撞检查 | 机械臂避障轨迹 |
+| 系统执行 | ROS 2 节点通信 | 底盘、机械臂与末端动作协同 |
+
+## 02　桌面抓取试验
 
 <p align="center">
-  <img src="media/trial-align.jpg" alt="实验室全景：机械臂越过桌面，把夹爪对准一只透明塑料瓶的两侧。" width="100%">
+  <img src="media/grasp-sequence.jpg" alt="试验一夹爪探入金属锅，试验二夹爪对准塑料瓶" width="100%">
 </p>
-<p align="center"><sub><strong>试验 02</strong> —— 末端夹爪对准透明塑料瓶的两侧。</sub></p>
+<p align="center"><sub><a href="media/trial-reach.jpg">01　容器内探取</a> · <a href="media/trial-align.jpg">02　瓶身两侧对准</a></sub></p>
 
-整机抓取流程由 RGB-D 点云感知、GraspNet 六自由度抓取位姿生成、MoveIt 运动学求解与避障轨迹规划，以及 ROS 2 通信与执行组成。
+容器探取需要为夹爪预留越过锅沿的空间，瓶身抓取则要求夹指对准目标两侧。两组试验分别检查接近路径与末端姿态，整机联调进一步覆盖自主导航、目标搜索与连续取放。
 
 <details>
-<summary><strong>工程细节 —— 整机布局、抓取规划与系统联调</strong></summary>
+<summary><strong>工程细节 · 整机布局、抓取规划与系统联调</strong></summary>
 <br>
 
 **整机布局与机电集成。** 作为队长，我统筹移动底盘、六轴机械臂、末端夹爪、RGB-D 相机及嵌入式计算平台的系统集成与调试。平台采用 AgileX X1 移动底盘与 RealMan 机械臂，安装布局兼顾机械臂工作空间、传感器视场与目标作业高度，并重点排查了机械臂与机器人本体及周边环境的运动干涉。
@@ -47,4 +47,4 @@
 
 ---
 
-[← 上一项：灵巧手手内旋转](../03-dexterous-hand/) · [项目目录](../../README.md#exhibits) · [下一项：视觉引导机械臂装配 →](../05-vision-guided-assembly/)
+[← 上一项：灵巧手手内操作](../03-dexterous-hand/) · [项目目录](../../README.md#exhibits) · [下一项：视觉引导装配 →](../05-vision-guided-assembly/)
