@@ -30,11 +30,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/03-dexterous-hand/"><img src="exhibits/03-dexterous-hand/media/cover.jpg" alt="项目 03 —— 仿真中的黑色灵巧手用白色指尖夹着一枚橙色方块，背景是蓝色网格。" width="100%"></a>
+<a href="exhibits/03-dexterous-hand/"><img src="exhibits/03-dexterous-hand/media/dual-cover.jpg" alt="项目 03 —— LEAP Hand 与 Revo3 分别执行有向旋转和三维姿态重定向。" width="100%"></a>
 <br><br>
-<strong>03 · 灵巧手手内旋转</strong><br>
-<em>基于强化学习的手内 360° 旋转控制</em><br>
-<sub>LEAP Hand · MuJoCo / mjlab · PPO</sub>
+<strong>03 · 灵巧手手内操作</strong><br>
+<em>从 360° 定向旋转到多物体三维姿态重定向</em><br>
+<sub>LEAP Hand / Revo3 · PPO · 双世界模型</sub>
 </td>
 <td width="50%" valign="top">
 <a href="exhibits/04-robocup-home/"><img src="exhibits/04-robocup-home/media/cover.jpg" alt="项目 04 —— 白色六轴机械臂安装在移动底盘上，位于实验室中。" width="100%"></a>
