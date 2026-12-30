@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="740" class="arch-svg" viewBox="0 0 1440 740" role="img" aria-label="双通道 RL-MPC 自适应控制架构图">
+          <style>  .arch-svg text{font-family:Microsoft YaHei, sans-serif}  .arch-svg .at{font-size:35px;font-weight:700;text-anchor:middle}  .arch-svg .as{font-size:23px;fill:#415550;text-anchor:middle}  .arch-svg .as.on-dark{fill:#dcebe5}  .arch-svg .hist-title{font-size:33px;font-weight:700;text-anchor:middle;fill:#203835}  .arch-svg .hist-sub{font-size:22px;fill:#5b6d67;text-anchor:middle}  .arch-svg .white{fill:#fffdf8}  .arch-svg .edge{fill:none;stroke:#233b35;stroke-width:2.8;stroke-linejoin:round;stroke-linecap:round}  .arch-svg .teal-edge{fill:none;stroke:#0b6f66;stroke-width:2.8;stroke-linejoin:round}  .arch-svg .rust-edge{fill:none;stroke:#c35b36;stroke-width:2.8;stroke-linejoin:round}  .arch-svg .tiny{font-size:19px;fill:#52645e}</style><rect width="1440" height="740" fill="#fffdf8"/><defs>
+            <marker id="arrInk" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#233b35"/></marker>
+            <marker id="arrTeal" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#0b6f66"/></marker>
+            <marker id="arrRust" viewBox="0 0 10 10" refX="8.4" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#c35b36"/></marker>
+          </defs>
+          <!-- connectors -->
+          <path class="edge" d="M720 107 V137" />
+          <path class="edge" d="M340 137 H1100" />
+          <path class="edge" d="M340 137 V165" marker-end="url(#arrInk)"/>
+          <path class="edge" d="M1100 137 V165" marker-end="url(#arrInk)"/>
+          <path class="teal-edge" d="M340 315 V400" marker-end="url(#arrTeal)"/>
+          <path class="rust-edge" d="M1100 315 V400" marker-end="url(#arrRust)"/>
+          <path class="teal-edge" d="M340 528 V576" marker-end="url(#arrTeal)"/>
+          <path class="rust-edge" d="M1030 528 V556 H640 V576" marker-end="url(#arrRust)"/>
+          <path class="edge" d="M750 645 H918" marker-end="url(#arrInk)"/>
+          <!-- state feedback right -->
+          <path class="edge" d="M1350 645 H1398 V60 H1063" marker-end="url(#arrInk)"/>
+          <text x="1220" y="48" class="tiny" text-anchor="middle">状态反馈</text>
+          <!-- short-term prediction left -->
+          <path class="edge" d="M170 705 V728 H45 V60 H383" marker-end="url(#arrInk)"/>
+          <text x="148" y="48" class="tiny" text-anchor="middle">短时预测</text>
+
+          <!-- history -->
+          <rect x="390" y="15" width="660" height="92" rx="15" fill="#fffdf8" stroke="#233b35" stroke-width="2.8"/>
+          <text x="720" y="53" class="hist-title">历史观测窗口 · 50 Hz</text>
+          <text x="720" y="84" class="hist-sub">最近 25 帧状态、运动指令与接触信息</text>
+
+          <!-- phi -->
+          <rect x="80" y="175" width="520" height="140" rx="15" fill="#e8f5f0" stroke="#0b6f66" stroke-width="2.8"/>
+          <text x="340" y="220" class="at" fill="#075c54">参数估计器 φ</text>
+          <text x="340" y="262" class="as" fill="#175a51">质量 · 质心偏移 · 摩擦</text>
+          <text x="340" y="294" class="as" fill="#175a51">及其不确定度</text>
+
+          <!-- pi -->
+          <rect x="840" y="175" width="520" height="140" rx="15" fill="#fff0e7" stroke="#c35b36" stroke-width="2.8"/>
+          <text x="1100" y="220" class="at" fill="#a44727">残差策略 π</text>
+          <text x="1100" y="270" class="as" fill="#8c452c">三轴线加速度 · 三轴角加速度修正</text>
+
+          <!-- guard -->
+          <rect x="80" y="410" width="1280" height="118" rx="15" fill="#f8f0df" stroke="#a17a43" stroke-width="2.8"/>
+          <text x="720" y="457" class="at" fill="#755628">保护层</text>
+          <text x="720" y="500" class="as" fill="#6d5a37">参数滤波 · 摩擦保守修正 · 残差限幅限速 · 异常回退</text>
+
+          <!-- mpc -->
+          <rect x="80" y="585" width="670" height="120" rx="15" fill="#142e29" stroke="#142e29" stroke-width="2.8"/>
+          <text x="415" y="632" class="at" fill="#fffdf8">非线性 MPC · 100 Hz</text>
+          <text x="415" y="674" class="as on-dark">更新动力学与接触约束，优化足端反力</text>
+
+          <!-- robot -->
+          <rect x="930" y="585" width="420" height="120" rx="15" fill="#f2f4ed" stroke="#233b35" stroke-width="2.8"/>
+          <text x="1140" y="632" class="at" fill="#172e29">Go2 / MuJoCo</text>
+          <text x="1140" y="674" class="as" fill="#50655d">关节力矩与接触响应</text>
+        </svg>

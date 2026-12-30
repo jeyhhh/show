@@ -4,71 +4,77 @@
 
 # 机器人项目图集
 
-**末端执行器设计 · 灵巧操作控制 · 机器人系统集成**
+**灵巧操作 · 足式运动控制 · 末端执行器设计 · 机器人系统集成**
 
-七项工程实践覆盖机器人接触建立、稳定保持与动态调控。从夹爪的几何约束到多指协同控制，再到感知与运动规划，项目页收录了样机照片、仿真回放与实验依据。
+八项工程实践覆盖机器人接触建立、稳定保持与动态调控。从夹爪的几何约束到多指协同控制，再到感知与运动规划，项目页收录了样机照片、仿真回放与实验依据。
 
 <a id="exhibits" name="exhibits"></a>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/01-multimodal-gripper/"><img src="exhibits/01-multimodal-gripper/media/index-card.png" alt="多模态夹爪，以环境接触触发推铲、抓握与夹持三种构型切换" width="100%"></a>
+<a href="exhibits/01-dexterous-hand/"><img src="exhibits/01-dexterous-hand/media/index-card.png" alt="LEAP Hand V11-1 立方体、圆柱体、椭球体三轴旋转仿真" width="100%"></a>
 <br><br>
-<a href="exhibits/01-multimodal-gripper/"><strong>01　多模态夹爪 ↗</strong></a><br>
-以环境接触触发推铲、抓握与夹持三种构型切换<br><br>
-<sub>多稳态机构 · 柔性铰链 · 力学测试</sub>
-</td>
-<td width="50%" valign="top">
-<a href="exhibits/02-four-bar-parallel-gripper/"><img src="exhibits/02-four-bar-parallel-gripper/media/index-card.png" alt="四连杆平行夹爪，通过连杆几何约束保持夹持面平行" width="100%"></a>
-<br><br>
-<a href="exhibits/02-four-bar-parallel-gripper/"><strong>02　四连杆平行夹爪 ↗</strong></a><br>
-通过连杆几何约束保持夹持面平行<br><br>
-<sub>平行四边形机构 · MuJoCo · FDM</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="exhibits/03-dexterous-hand/"><img src="exhibits/03-dexterous-hand/media/index-card.png" alt="LEAP Hand V11-1 立方体、圆柱体、椭球体三轴旋转仿真" width="100%"></a>
-<br><br>
-<a href="exhibits/03-dexterous-hand/"><strong>03　LEAP · 三物体定轴旋转 ↗</strong></a><br>
+<a href="exhibits/01-dexterous-hand/"><strong>01　LEAP · 三物体定轴旋转 ↗</strong></a><br>
 V11-1 三物体定轴旋转 · 三段策略回放<br>训练耗时减少 <strong>44.0%</strong> · 3,132 次仿真评测<br><br>
 <sub>LEAP Hand · MuJoCo · PPO · 自适应课程</sub>
 </td>
 <td width="50%" valign="top">
-<a href="exhibits/04-revo3-so3/"><img src="exhibits/04-revo3-so3/media/index-card.png" alt="Revo3 操作圆角骰子、柠檬和圆柱体" width="100%"></a>
+<a href="exhibits/02-revo3-so3/"><img src="exhibits/02-revo3-so3/media/index-card.png" alt="Revo3 操作圆角骰子、柠檬和圆柱体" width="100%"></a>
 <br><br>
-<a href="exhibits/04-revo3-so3/"><strong>04　Revo3 · SO(3) 姿态重定向 ↗</strong></a><br>
+<a href="exhibits/02-revo3-so3/"><strong>02　Revo3 · SO(3) 姿态重定向 ↗</strong></a><br>
 FW3 随机目标姿态重定向 · 三物体联合训练<br>稳停成功率 <strong>87.0%</strong> · 300 次仿真评测<br><br>
 <sub>Revo3 · Isaac Lab · 双世界模型 · Twin-MinG</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/05-robocup-home/"><img src="exhibits/05-robocup-home/media/index-card.png" alt="RoboCup@Home 移动操作机器人，在家居场景中完成导航、搜索与连续取放" width="100%"></a>
+<a href="exhibits/03-go2-rl-mpc/"><img src="exhibits/03-go2-rl-mpc/media/index-card.png" alt="Go2 四足机器人随机方块地形仿真" width="100%"></a>
 <br><br>
-<a href="exhibits/05-robocup-home/"><strong>05　移动操作机器人 ↗</strong></a><br>
-在家居场景中完成导航、搜索与连续取放<br><br>
-<sub>ROS 2 · GraspNet · MoveIt</sub>
+<a href="exhibits/03-go2-rl-mpc/"><strong>03　Go2 · 四足机器人自适应控制 ↗</strong></a><br>
+负载与摩擦变化下的参数辨识及残差补偿<br>低摩擦转向 · 120 回合配对仿真<br><br>
+<sub>MuJoCo · 非线性 MPC · PPO</sub>
 </td>
 <td width="50%" valign="top">
-<a href="exhibits/06-vision-guided-assembly/"><img src="exhibits/06-vision-guided-assembly/media/index-card.png" alt="视觉引导机械臂装配，从散乱零件识别到定向放置，端到端定位误差 ≤ 1.5 mm" width="100%"></a>
+<a href="exhibits/04-robocup-home/"><img src="exhibits/04-robocup-home/media/index-card.png" alt="RoboCup@Home 移动操作机器人，在家居场景中完成导航、搜索与连续取放" width="100%"></a>
 <br><br>
-<a href="exhibits/06-vision-guided-assembly/"><strong>06　视觉引导装配 ↗</strong></a><br>
-从散乱零件识别到定向放置，端到端定位误差 ≤ 1.5 mm<br><br>
-<sub>6D 位姿估计 · 手眼标定 · MoveIt 2</sub>
+<a href="exhibits/04-robocup-home/"><strong>04　移动操作机器人 ↗</strong></a><br>
+在家居场景中完成导航、搜索与连续取放<br><br>
+<sub>ROS 2 · GraspNet · MoveIt</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/07-underwater-robot/"><img src="exhibits/07-underwater-robot/media/index-card.png" alt="水下机器人，围绕透明舱段布置推进器、夹持支架与照明组件" width="100%"></a>
+<a href="exhibits/05-multimodal-gripper/"><img src="exhibits/05-multimodal-gripper/media/index-card.png" alt="多模态夹爪，以环境接触触发推铲、抓握与夹持三种构型切换" width="100%"></a>
 <br><br>
-<a href="exhibits/07-underwater-robot/"><strong>07　水下机器人 ↗</strong></a><br>
+<a href="exhibits/05-multimodal-gripper/"><strong>05　多模态夹爪 ↗</strong></a><br>
+以环境接触触发推铲、抓握与夹持三种构型切换<br><br>
+<sub>多稳态机构 · 柔性铰链 · 力学测试</sub>
+</td>
+<td width="50%" valign="top">
+<a href="exhibits/06-four-bar-parallel-gripper/"><img src="exhibits/06-four-bar-parallel-gripper/media/index-card.png" alt="四连杆平行夹爪，通过连杆几何约束保持夹持面平行" width="100%"></a>
+<br><br>
+<a href="exhibits/06-four-bar-parallel-gripper/"><strong>06　四连杆平行夹爪 ↗</strong></a><br>
+通过连杆几何约束保持夹持面平行<br><br>
+<sub>平行四边形机构 · MuJoCo · FDM</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="exhibits/07-vision-guided-assembly/"><img src="exhibits/07-vision-guided-assembly/media/index-card.png" alt="视觉引导机械臂装配，从散乱零件识别到定向放置，端到端定位误差 ≤ 1.5 mm" width="100%"></a>
+<br><br>
+<a href="exhibits/07-vision-guided-assembly/"><strong>07　视觉引导装配 ↗</strong></a><br>
+从散乱零件识别到定向放置，端到端定位误差 ≤ 1.5 mm<br><br>
+<sub>6D 位姿估计 · 手眼标定 · MoveIt 2</sub>
+</td>
+<td width="50%" valign="top">
+<a href="exhibits/08-underwater-robot/"><img src="exhibits/08-underwater-robot/media/index-card.png" alt="水下机器人，围绕透明舱段布置推进器、夹持支架与照明组件" width="100%"></a>
+<br><br>
+<a href="exhibits/08-underwater-robot/"><strong>08　水下机器人 ↗</strong></a><br>
 围绕透明舱段布置推进器、夹持支架与照明组件<br><br>
 <sub>圆柱舱段 · 涵道推进 · 前置照明</sub>
 </td>
-<td width="50%" valign="middle" align="center">
-<a href="research.md"><strong>论文与研究项目 ↗</strong></a><br><br>机器人机构 · 医学影像 · 无标记细胞分析
-</td>
 </tr>
 </table>
+
+[论文与研究项目 ↗](research.md)　机器人机构 · 医学影像 · 无标记细胞分析
