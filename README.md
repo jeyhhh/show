@@ -74,6 +74,8 @@ FW3 随机目标姿态重定向 · 三物体联合训练<br>稳停成功率 <str
 <tr>
 <td width="50%" valign="top">
 <a id="publications" name="publications"></a>
+<a href="research.md#biomedical"><img src="assets/research/index-card.png" alt="深度学习与生物医学成像概念插画，细胞形态与超声病灶分割" width="100%"></a>
+<br><br>
 <a href="research.md#biomedical"><strong>09　深度学习与生物医学成像 ↗</strong></a><br>
 无标记细胞分析 · 白血病分型 · 乳腺超声分割<br><br>
 <sub>FreqWNet · FreqMIL · FreqViM</sub>
@@ -81,4 +83,4 @@ FW3 随机目标姿态重定向 · 三物体联合训练<br>稳停成功率 <str
 </tr>
 </table>
 
-<sub>封面为 AI 生成的概念插画。</sub>
+<sub>首页主视觉与第 09 项封面为 AI 生成的概念插画。</sub>
