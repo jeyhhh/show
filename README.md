@@ -1,14 +1,16 @@
 <p align="center">
-  <img src="assets/portfolio.jpg" alt="Making Contact，手持多稳态夹爪样机" width="100%">
+  <img src="assets/research-cover.png" alt="机器人与机器学习研究作品集概念插画，灵巧手操控包含细胞影像的透明立方体" width="100%">
 </p>
 
-# 机器人项目图集
-
-**灵巧操作 · 足式运动控制 · 末端执行器设计 · 机器人系统集成**
-
-八项工程实践覆盖机器人接触建立、稳定保持与动态调控。从夹爪的几何约束到多指协同控制，再到感知与运动规划，项目页收录了样机照片、仿真回放与实验依据。
+<p align="center">
+  <a href="#exhibits"><strong>机器人项目 · 08</strong></a>　 /　 <a href="#publications"><strong>深度学习论文 · 03</strong></a>　 /　 <a href="research.md">科研经历与个人贡献 ↗</a>
+</p>
 
 <a id="exhibits" name="exhibits"></a>
+
+## 01　机器人系统与控制
+
+灵巧操作与足式运动控制、末端执行器设计、机器人系统集成。各项目收录样机或仿真演示、控制方法与实验数据。
 
 <table>
 <tr>
@@ -77,4 +79,42 @@ FW3 随机目标姿态重定向 · 三物体联合训练<br>稳停成功率 <str
 </tr>
 </table>
 
-[论文与研究项目 ↗](research.md)　机器人机构 · 医学影像 · 无标记细胞分析
+<a id="publications" name="publications"></a>
+
+## 02　深度学习与生物医学成像
+
+三项研究分别针对单细胞状态预测、患者级疾病分型与超声图像分割。点击网络架构图查看论文原图。
+
+<table>
+<tr>
+<td width="42%" align="center"><a href="assets/research/freqwnet.png"><img width="100%" src="assets/research/freqwnet.png" alt="FreqWNet 网络架构图"></a></td>
+<td width="58%">
+<a href="research.md#freqwnet"><strong>FreqWNet　/　肺癌化疗中细胞死亡通路的无标记预测 ↗</strong></a><br>
+<sub>Displays · 2026　·　共一第二</sub><br><br>
+双流 ResNet-18 · Haar 小波分解 · 跨模态注意力<br>准确率 <strong>98.75%</strong>　F1 <strong>98.42%</strong><br><br>
+<a href="research.md#freqwnet">研究方法与个人贡献</a>　·　<a href="https://doi.org/10.1016/j.displa.2025.103272">论文 DOI ↗</a>
+</td>
+</tr>
+<tr>
+<td width="42%" align="center"><a href="assets/research/freqmil-detail.png"><img width="100%" src="assets/research/freqmil-detail.png" alt="FreqMIL 网络架构图"></a></td>
+<td width="58%">
+<a href="research.md#freqmil"><strong>FreqMIL　/　基于多示例学习的急性白血病分型 ↗</strong></a><br>
+<sub>IEEE ICASSP · 2026　·　第三作者</sub><br><br>
+频率感知 Mamba · 多示例学习 · 患者级分类<br>33 例骨髓样本，229,835 张单细胞图像<br>样本级准确率 <strong>92.08%</strong><br><br>
+<a href="research.md#freqmil">研究方法与个人贡献</a>　·　<a href="https://doi.org/10.1109/ICASSP55912.2026.11464840">论文 DOI ↗</a>
+</td>
+</tr>
+<tr>
+<td width="42%" align="center"><a href="assets/research/freqvim.png"><img width="100%" src="assets/research/freqvim.png" alt="FreqViM 网络架构图"></a></td>
+<td width="58%">
+<a href="research.md#freqvim"><strong>FreqViM　/　乳腺超声图像病灶分割 ↗</strong></a><br>
+<sub>Journal of Visual Communication and Image Representation · 2026　·　共同第一作者</sub><br><br>
+拉普拉斯金字塔 · Vision Mamba · 双流注意力<br>分割 F1　Dataset-B <strong>85.05%</strong> · BUSI <strong>84.82%</strong> · BUSI-WHU <strong>90.60%</strong><br><br>
+<a href="research.md#freqvim">研究方法与个人贡献</a>　·　<a href="https://doi.org/10.1016/j.jvcir.2026.104961">论文 DOI ↗</a>
+</td>
+</tr>
+</table>
+
+[完整科研经历与论文成果 ↗](research.md)　·　[返回机器人项目 ↑](#exhibits)
+
+<sub>首页封面为 AI 生成的概念插画。项目演示与论文图表的来源见各条目。</sub>

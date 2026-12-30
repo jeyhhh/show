@@ -18,9 +18,11 @@
 
 ## 无标记细胞成像与医学图像分析
 
+<a id="freqwnet" name="freqwnet"></a>
+
 ### FreqWNet｜肺癌化疗中细胞死亡通路的无标记预测
 
-**共一第二** · *Displays*，2026 · 2025.05—2025.09
+**共一第二** · *Displays*，2026 · 2025.05—2025.09 · [论文 DOI](https://doi.org/10.1016/j.displa.2025.103272)
 
 *Frequency-Guided Wavelet Network for Label-Free Cell Death Pathway Prediction in Lung Cancer Chemotherapy*
 
@@ -31,6 +33,8 @@
 **个人贡献**　负责 FreqWNet 整体网络架构设计与 PyTorch 实现。采用双流 ResNet-18 分别提取两种模态的多层次特征，通过离散 Haar 小波变换分离高、低频分量，再利用跨模态交叉注意力实现双向特征对齐与融合。
 
 **实验结果**　在两个 OTS-IFC 单细胞成像数据集上开展评估，论文报告的准确率为 **98.75%**，F1 为 **98.42%**，优于 MedViT 和 MedMamba。通过消融实验评估各模块的贡献，结合 UMAP 与 Grad-CAM 分析特征分布和模型关注区域。
+
+<a id="freqmil" name="freqmil"></a>
 
 ### FreqMIL｜基于多示例学习的急性白血病分型
 
@@ -53,9 +57,11 @@
 
 **实验结果**　研究纳入 33 例临床骨髓样本，包括急性淋巴细胞白血病（ALL）7 例、急性髓系白血病（AML）18 例及健康对照 8 例，共 229,835 张细胞图像。样本级分类准确率为 **92.08%**。
 
+<a id="freqvim" name="freqvim"></a>
+
 ### FreqViM｜基于频域增强 Vision Mamba 的乳腺超声病灶分割
 
-**共同第一作者** · *Journal of Visual Communication and Image Representation*，2025 · 2025.04—2025.07
+**共同第一作者** · *Journal of Visual Communication and Image Representation*，2026 · 2025.04—2025.07 · [论文 DOI](https://doi.org/10.1016/j.jvcir.2026.104961)
 
 *Frequency-enhanced Vision Mamba for Ultrasound Image Breast Cancer Segmentation*
 
