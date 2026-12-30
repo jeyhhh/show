@@ -16,6 +16,8 @@
 
 [相关样机 · 多模态夹爪](exhibits/05-multimodal-gripper/)
 
+<a id="biomedical" name="biomedical"></a>
+
 ## 无标记细胞成像与医学图像分析
 
 <a id="freqwnet" name="freqwnet"></a>
