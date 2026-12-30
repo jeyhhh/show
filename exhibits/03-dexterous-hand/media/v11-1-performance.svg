@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="492" viewBox="0 0 1200 492"><title>LEAP Hand / Adaptive curriculum / Training time and paired evaluation</title><rect width="1200" height="492" rx="20" fill="#0b1320"/><g font-family="Arial, sans-serif">
+<text x="44" y="50" fill="#65dec0" font-size="21" font-weight="700" text-anchor="start">LEAP HAND    /    V11-1</text>
+<text x="1154" y="50" fill="#aec2d5" font-size="18" font-weight="400" text-anchor="end">PPO     +     ADAPTIVE CURRICULUM</text>
+<rect x="44" y="75" width="1112" height="1" rx="0" fill="#27394d"/>
+<text x="44" y="122" fill="#aec2d5" font-size="18" font-weight="700" text-anchor="start">TRAINING TIME</text>
+<text x="44" y="196" fill="#65dec0" font-size="68" font-weight="700" text-anchor="start">−44.0%</text>
+<text x="44" y="236" fill="#aec2d5" font-size="22" font-weight="400" text-anchor="start">12.36 h   →   6.92 h</text>
+<text x="445" y="122" fill="#aec2d5" font-size="18" font-weight="700" text-anchor="start">TASK SUCCESS</text>
+<text x="445" y="196" fill="#f2f7ff" font-size="68" font-weight="700" text-anchor="start">83.05%</text>
+<text x="445" y="236" fill="#aec2d5" font-size="22" font-weight="400" text-anchor="start">2,601 / 3,132 trials</text>
+<text x="840" y="122" fill="#aec2d5" font-size="18" font-weight="700" text-anchor="start">PATH ≤ 15°</text>
+<text x="840" y="196" fill="#f2f7ff" font-size="68" font-weight="700" text-anchor="start">60.89%</text>
+<text x="840" y="236" fill="#aec2d5" font-size="22" font-weight="400" text-anchor="start">Success with tilt limit</text>
+<rect x="44" y="269" width="1112" height="1" rx="0" fill="#27394d"/>
+<text x="44" y="310" fill="#f2f7ff" font-size="23" font-weight="700" text-anchor="start">Cumulative training time</text>
+<text x="1156" y="310" fill="#aec2d5" font-size="18" font-weight="400" text-anchor="end">Segment boundaries indicate stage transitions</text>
+<text x="44" y="363" fill="#819bb5" font-size="22" font-weight="700" text-anchor="start">V11</text>
+<rect x="153" y="337" width="856" height="35" rx="5" fill="#18273b"/>
+<rect x="153" y="337" width="185.30298944732965" height="35" rx="3" fill="#819bb5"/>
+<text x="246.65149472366483" y="361" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<rect x="340.30298944732965" y="337" width="172.7787073044729" height="35" rx="3" fill="#819bb5"/>
+<text x="427.6923430995661" y="361" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<rect x="515.0816967518026" y="337" width="162.54496072838396" height="35" rx="3" fill="#819bb5"/>
+<text x="597.3541771159945" y="361" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">3</text>
+<rect x="679.6266574801865" y="337" width="162.56583960540001" height="35" rx="3" fill="#819bb5"/>
+<text x="761.9095772828865" y="361" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<rect x="844.1924970855865" y="337" width="162.80750291441348" height="35" rx="3" fill="#819bb5"/>
+<text x="926.5962485427933" y="361" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">5</text>
+<text x="1156" y="363" fill="#819bb5" font-size="24" font-weight="700" text-anchor="end">12.36 h</text>
+<text x="44" y="423" fill="#65dec0" font-size="22" font-weight="700" text-anchor="start">V11-1</text>
+<rect x="153" y="397" width="856" height="35" rx="5" fill="#18273b"/>
+<rect x="153" y="397" width="81.78961270256438" height="35" rx="3" fill="#65dec0"/>
+<text x="194.8948063512822" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">1</text>
+<rect x="236.7896127025644" y="397" width="75.64991774069607" height="35" rx="3" fill="#65dec0"/>
+<text x="275.6145715729124" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">2</text>
+<rect x="314.4395304432604" y="397" width="48.20026207150809" height="35" rx="3" fill="#65dec0"/>
+<text x="339.5396614790145" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">3</text>
+<rect x="364.63979251476854" y="397" width="53.17222311952452" height="35" rx="3" fill="#65dec0"/>
+<text x="392.22590407453083" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">4</text>
+<rect x="419.81201563429306" y="397" width="30.403020588883464" height="35" rx="3" fill="#65dec0"/>
+<text x="436.0135259287348" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">5</text>
+<rect x="452.2150362231765" y="397" width="43.92714872633644" height="35" rx="3" fill="#65dec0"/>
+<text x="475.17861058634475" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">6</text>
+<rect x="498.14218494951297" y="397" width="57.32116761072945" height="35" rx="3" fill="#65dec0"/>
+<text x="527.8027687548777" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">7</text>
+<rect x="557.4633525602424" y="397" width="72.75565257629393" height="35" rx="3" fill="#65dec0"/>
+<text x="594.8411788483894" y="421" fill="#0b1320" font-size="17" font-weight="700" text-anchor="middle">8</text>
+<text x="1156" y="423" fill="#65dec0" font-size="24" font-weight="700" text-anchor="end">6.92 h</text>
+<text x="44" y="470" fill="#aec2d5" font-size="18" font-weight="400" text-anchor="start">RTX 4090     /     3,072 environments     /     32 steps per rollout</text>
+<text x="1156" y="470" fill="#aec2d5" font-size="18" font-weight="400" text-anchor="end">Evaluation seed 9042</text>
+</g></svg>

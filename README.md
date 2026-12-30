@@ -29,10 +29,10 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="exhibits/03-dexterous-hand/"><img src="exhibits/03-dexterous-hand/media/project-card.jpg" alt="灵巧手手内操作与姿态控制，从有向 360° 旋转到多物体三维姿态重定向" width="100%"></a>
+<a href="exhibits/03-dexterous-hand/"><img src="exhibits/03-dexterous-hand/media/project-card.jpg" alt="灵巧手手内操作与姿态控制，三物体定轴旋转与 SO(3) 姿态重定向" width="100%"></a>
 <br><br>
 <a href="exhibits/03-dexterous-hand/"><strong>03　灵巧手手内操作 ↗</strong></a><br>
-从有向 360° 旋转到多物体三维姿态重定向<br><br>
+三物体定轴旋转与 SO(3) 姿态重定向<br>V11-1 训练耗时减少 <strong>44.0%</strong> · 3,132 次仿真评测<br><br>
 <sub>LEAP Hand · Revo3 · PPO · 双世界模型</sub>
 </td>
 <td width="50%" valign="top">
