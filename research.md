@@ -6,7 +6,7 @@
 
 ### 多稳态柔性机构的构型设计与冲击运动
 
-**共一第二** · 论文撰写中 · 2025.09 至今
+**共一第二** · 论文撰写中 · 2025.09
 
 *Structurally Encoded Energy Landscapes Enable Task-programmed Robotic Reconfiguration and Impulsive Motion*
 
