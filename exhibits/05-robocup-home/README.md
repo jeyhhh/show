@@ -1,4 +1,4 @@
-[← 全部项目](../../README.md#exhibits) · 04 / 06
+[← 全部项目](../../README.md#exhibits) · 05 / 07
 
 # RoboCup@Home 移动操作机器人
 
@@ -47,4 +47,4 @@
 
 ---
 
-[← 上一项：灵巧手手内操作](../03-dexterous-hand/) · [项目目录](../../README.md#exhibits) · [下一项：视觉引导装配 →](../05-vision-guided-assembly/)
+[← 上一项：Revo3 · SO(3) 姿态重定向](../04-revo3-so3/) · [项目目录](../../README.md#exhibits) · [下一项：视觉引导装配 →](../06-vision-guided-assembly/)

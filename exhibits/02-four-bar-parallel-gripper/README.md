@@ -1,4 +1,4 @@
-[← 全部项目](../../README.md#exhibits) · 02 / 06
+[← 全部项目](../../README.md#exhibits) · 02 / 07
 
 # 四连杆平行夹爪
 
@@ -42,4 +42,4 @@
 
 ---
 
-[← 上一项：多模态夹爪](../01-multimodal-gripper/) · [项目目录](../../README.md#exhibits) · [下一项：灵巧手手内操作 →](../03-dexterous-hand/)
+[← 上一项：多模态夹爪](../01-multimodal-gripper/) · [项目目录](../../README.md#exhibits) · [下一项：LEAP · 三物体定轴旋转 →](../03-dexterous-hand/)

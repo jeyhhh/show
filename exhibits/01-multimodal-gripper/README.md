@@ -1,4 +1,4 @@
-[← 全部项目](../../README.md#exhibits) · 01 / 06
+[← 全部项目](../../README.md#exhibits) · 01 / 07
 
 # 多模态夹爪
 

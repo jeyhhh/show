@@ -1,4 +1,4 @@
-[← 全部项目](../../README.md#exhibits) · 05 / 06
+[← 全部项目](../../README.md#exhibits) · 06 / 07
 
 # 视觉引导机械臂装配
 
@@ -45,4 +45,4 @@ YOLO-seg 提供实例掩码，几何边缘模板匹配用于估计零件的位�
 
 ---
 
-[← 上一项：移动操作机器人](../04-robocup-home/) · [项目目录](../../README.md#exhibits) · [下一项：水下机器人 →](../06-underwater-robot/)
+[← 上一项：移动操作机器人](../05-robocup-home/) · [项目目录](../../README.md#exhibits) · [下一项：水下机器人 →](../07-underwater-robot/)

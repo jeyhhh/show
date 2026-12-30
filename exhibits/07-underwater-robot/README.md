@@ -1,4 +1,4 @@
-[← 全部项目](../../README.md#exhibits) · 06 / 06
+[← 全部项目](../../README.md#exhibits) · 07 / 07
 
 # 水下机器人
 
@@ -19,4 +19,4 @@
 
 ---
 
-[← 上一项：视觉引导装配](../05-vision-guided-assembly/) · [项目目录](../../README.md#exhibits)
+[← 上一项：视觉引导装配](../06-vision-guided-assembly/) · [项目目录](../../README.md#exhibits)
