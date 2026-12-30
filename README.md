@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/research-cover.png" alt="机器人与机器学习研究作品集概念插画，灵巧手操控包含细胞影像的透明立方体" width="100%">
+  <img src="assets/research-cover.png" alt="机器人与机器学习研究作品集概念插画，四足机器人、轮式移动机械臂与灵巧手，背景为细胞结构与频域信号" width="100%">
 </p>
 
 <a id="exhibits" name="exhibits"></a>
